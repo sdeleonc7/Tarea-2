@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Cronómetro</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>Tarea 2 Cronometro</h1>
+                <div id="display">00:00:00.00</div>
+            </header>
+
+            <section class="controls">
+                <button id="startBtn" class="btn primary">
+                    Iniciar/Continuar
+                </button>
+                <button id="captureBtn" class="btn secondary" disabled>
+                    Capturar tiempo
+                </button>
+                <button id="stopBtn" class="btn warning">Pausa</button>
+                <button id="resetBtn" class="btn danger">Reiniciar</button>
+            </section>
+
+            <section class="results">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Pos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+                            <th>Nombre&nbsp;&nbsp;&nbsp;&nbsp;</th>
+                            <th>Tiempo Total&nbsp;&nbsp;</th>
+                            <th>Diferencia (Lider)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsBody"></tbody>
+                </table>
+            </section>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
